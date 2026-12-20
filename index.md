@@ -3,7 +3,7 @@ title: Home
 ---
 # Welcome
 
-I'm Supriyo Roy. This site collects my projects and notes on DevOps, cloud and web development.
+I'm Simpee Yadav. This site collects my projects and notes on DevOps, cloud and web development.
 
 - [About me](about.html)
 - [Projects](projects.html)
